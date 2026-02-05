@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WorkmMan To Do List</title>
+    <link rel="icon" type="image" href="/image/w.png" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-purple-500 text-black flex justify-center items-center h-screen"
+  >
+    <main class="relative flex flex-col items-start w-96 h-[34rem]">
+      <img
+        src="/image/—Pngtree—white single cartoon cloud clipart_4221547.png"
+        alt="awan"
+        class="absolute w-60 -top-55 -left-20 sm:-left-40 md:-left-60 xl:-left-[30rem]"
+      />
+      <form
+        action=""
+        id="LoginForm"
+        class="flex justify-center items-center flex-col gap-4 w-96 h-[28rem] z-10"
+        onsubmit="login(event)"
+      >
+        <h1 class="text-2xl font-bold text-white">
+          Welcome Back <span class="text-emerald-300">Work</span
+          ><span class="text-red-600">Man</span> People
+        </h1>
+        <fieldset
+          class="flex justify-start flex-col gap-3 px-10 w-96 h-[28rem] text-base sm:w-[40rem] md:w-[45rem] lg:w-[60] xl:w-[75rem]"
+        >
+          <legend class="mx-auto text-2xl py-2 my-2 text-white font-bold">
+            Login
+          </legend>
+          <label for="email">Email</label>
+          <input
+            type="text"
+            placeholder="Enter your Email"
+            name="email"
+            id="email"
+            class="px-3 py-2 bg-white rounded-full"
+          />
+          <label for="password">Password</label>
+          <input
+            type="password"
+            placeholder="Enter your Password"
+            name="password"
+            id="password"
+            class="px-3 py-2 bg-white rounded-full"
+          />
+          <a
+            href="#"
+            class="text-right text-black hover:underline active:text-blue-300"
+            >Forgot Password?</a
+          >
+          <button
+            type="submit"
+            class="px-3 py-2 bg-black text-white rounded-full hover:bg-zinc-800 active:bg-zinc-700"
+          >
+            Login
+          </button>
+          <button
+            type="reset"
+            class="px-3 py-2 bg-red-600 text-white rounded-full hover:bg-red-500 active:bg-red-400"
+          >
+            Reset
+          </button>
+          <button
+            type="submit"
+            class="flex justify-center items-center gap-2 px-3 py-2 bg-black text-white rounded-full hover:bg-zinc-800 active:bg-zinc-700"
+          >
+            <img
+              class="w-6 h-6"
+              src="/image/Google logo.png"
+              alt="Google logo"
+            />
+            Log in with Google
+          </button>
+          <div class="mx-auto">Or</div>
+          <div class="mx-auto text-white">
+            Don't have an account?
+            <a
+              href="/pages/register.html"
+              class="text-red-600 font-bold hover:underline active:text-blue-300"
+              >Sign up</a
+            >
+          </div>
+          <button></button>
+        </fieldset>
+      </form>
+      <img
+        src="/image/woker walk - Diedit.png"
+        alt="walk worker"
+        class="w-70 absolute -bottom-50 right-1 sm:-right-35 md:-right-50 xl:-right-[27rem]"
+      />
+    </main>
+    <script src="/scripts/login.js"></script>
+  </body>
+</html>
